@@ -1,0 +1,30 @@
+{
+ "brand": "VELOCITY DANISH",
+ "language": "Danish",
+ "native_label": "DANSK",
+ "level": "A2",
+ "speaking": "taler",
+ "listening": "lytter",
+ "host1": "MIKKEL",
+ "host2": "FREJA",
+ "site": "velocitydanish.com",
+ "accent": [
+  255,
+  170,
+  190
+ ],
+ "accent2": [
+  225,
+  60,
+  90
+ ],
+ "text_keys": [
+  "target"
+ ],
+ "translit_key": null,
+ "script_font": null,
+ "shape": false,
+ "rtl": false,
+ "spaced": true,
+ "lang_tag": "da"
+}
